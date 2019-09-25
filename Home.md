@@ -1,4 +1,4 @@
 # Git basics
   * first
   * second
-  *third
+  * third
